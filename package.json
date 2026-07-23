@@ -1,6 +1,6 @@
 {
   "name": "visionary-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A Visionary CLI for AI-assisted writing workflows, content publishing, and article management.",
   "type": "module",
   "bin": {
