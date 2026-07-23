@@ -1,17 +1,36 @@
 {
-  "name": "@visionary/cli",
+  "name": "visionary-cli",
   "version": "0.1.0",
+  "description": "A Visionary CLI for AI-assisted writing workflows, content publishing, and article management.",
   "type": "module",
   "bin": {
-    "visionary": "./bin/visionary.mjs",
-    "visionary-cli": "./bin/visionary.mjs"
+    "visionary": "bin/visionary.mjs",
+    "visionary-cli": "bin/visionary.mjs"
   },
   "engines": {
     "node": ">=20"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/PassingTraveller111/visionary-cli.git"
+  },
+  "homepage": "https://github.com/PassingTraveller111/visionary-cli#readme",
+  "bugs": {
+    "url": "https://github.com/PassingTraveller111/visionary-cli/issues"
+  },
+  "keywords": [
+    "visionary",
+    "cli",
+    "markdown",
+    "publishing",
+    "ai-writing"
+  ],
+  "author": "PassingTraveller111",
+  "license": "MIT",
   "files": [
     "bin",
     "*.mjs",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ]
 }
