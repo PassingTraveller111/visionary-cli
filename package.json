@@ -1,0 +1,17 @@
+{
+  "name": "@visionary/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "visionary": "./bin/visionary.mjs",
+    "visionary-cli": "./bin/visionary.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "*.mjs",
+    "README.md"
+  ]
+}
