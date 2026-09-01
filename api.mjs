@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
-import { basename, join } from 'node:path';
+import { basename, extname, join } from 'node:path';
 
 const DEFAULT_BASE_URLS = ['https://visionaryblog.cn'];
 const CONFIG_DIR = join(homedir(), '.visionary-cli');
@@ -123,7 +123,14 @@ export async function getCurrentUser(options) {
 export async function uploadFileRequest(options, path, filePath) {
   const buffer = await readFile(filePath);
   const formData = new FormData();
-  formData.append('file', new Blob([buffer]), basename(filePath));
+  const mimeType = {
+    '.gif': 'image/gif',
+    '.jpg': 'image/jpeg',
+    '.jpeg': 'image/jpeg',
+    '.png': 'image/png',
+    '.webp': 'image/webp',
+  }[extname(filePath).toLowerCase()] || 'application/octet-stream';
+  formData.append('file', new Blob([buffer], { type: mimeType }), basename(filePath));
 
   const response = await request(path, options, {
     method: 'POST',

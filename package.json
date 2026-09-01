@@ -10,6 +10,9 @@
   "engines": {
     "node": ">=20"
   },
+  "scripts": {
+    "test": "node --test"
+  },
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/PassingTraveller111/visionary-cli.git"
